@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomination Assistant</title>
+  <meta name="description" content="Answer once, nominate many times: Stevie Awards nomination assistant (MVP 2, test).">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c9972b'/%3E%3Cpath d='M16 6l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7-5.4-4.7 7.1-.6z' fill='%231f1a0e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <a class="sr-only" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">&#9733;</span>
+      <span>Nomination Assistant</span><span class="tag">American Business Awards 2027 &middot; test</span></div>
+    <div class="top-actions">
+      <span id="saved-status" role="status" aria-live="polite"></span>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch between light and dark theme">&#9680;</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Welcome / sign-in -->
+    <section id="screen-welcome" class="screen" aria-labelledby="welcome-title">
+      <div class="welcome">
+        <h1 id="welcome-title">Answer once. Nominate many times.</h1>
+        <p class="lead">One friendly conversation fills every Stevie nomination form your answers can complete.
+          You check every word before anything is saved.</p>
+        <div class="options">
+          <button id="resume" class="option-card" type="button" hidden>
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>Continue where you left off</strong><span class="muted">Your answers are saved.</span></span>
+          </button>
+          <button id="start-l1" class="option-card" type="button">
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>Start as a test entrant on L1</strong>
+              <span class="muted" id="l1-note">Creates a throwaway entrant on Stevie's test system; approved drafts are saved
+                and read back there.</span></span>
+          </button>
+          <button id="start-demo" class="option-card" type="button">
+            <span class="dot" aria-hidden="true"></span>
+            <span><strong>Try the demo (no L1)</strong>
+              <span class="muted">Everything works the same; approved drafts stay here instead of being saved to Stevie.</span></span>
+          </button>
+        </div>
+        <ul class="promise">
+          <li>No submission and no payment happen here: this prepares drafts only.</li>
+          <li>Nothing is invented: missing facts are asked for or left as visible gaps.</li>
+          <li>No scores or win predictions. Fees come from Stevie's official fee list.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Chat -->
+    <section id="screen-chat" class="screen" hidden aria-label="Interview">
+      <div class="layout">
+        <aside class="panel" aria-label="Your progress">
+          <div class="meter" id="meter">
+            <div><div class="meter-num" id="meter-num" aria-live="polite">0</div>
+              <div class="meter-label" id="meter-label">categories you can enter</div></div>
+            <div class="bar" aria-hidden="true"><i id="meter-bar"></i></div>
+          </div>
+          <ul class="forms-list" id="forms-list" aria-label="Forms your answers fill"></ul>
+          <div class="preview" id="preview" hidden></div>
+          <h2>Topics</h2>
+          <ul class="topics" id="topics"></ul>
+          <button class="btn primary" id="to-matches" type="button" disabled>See my matches</button>
+        </aside>
+        <div class="chat">
+          <ol id="log" class="log" role="log" aria-live="polite" aria-label="Conversation"></ol>
+          <div id="typing" class="typing" hidden aria-hidden="true">Thinking&hellip;</div>
+          <form id="composer" class="composer" autocomplete="off" aria-label="Your answer"></form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Matches -->
+    <section id="screen-matches" class="screen" hidden aria-labelledby="matches-title">
+      <div class="page-head">
+        <div><h1 id="matches-title">Your matches</h1>
+          <div class="muted" id="matches-sub"></div></div>
+        <button class="btn" id="back-to-chat" type="button">Back to the chat</button>
+      </div>
+      <div id="nudges" class="nudges"></div>
+      <div id="groups"></div>
+    </section>
+
+    <!-- Review -->
+    <section id="screen-review" class="screen" hidden aria-labelledby="review-title">
+      <div class="page-head">
+        <div><h1 id="review-title">Check your forms</h1>
+          <div class="muted">Open and confirm every answer, then approve each form. Nothing is saved before you approve.</div></div>
+        <div class="row"><button class="btn" id="review-to-matches" type="button">Add categories</button>
+          <button class="btn primary" id="to-done" type="button" disabled>Finish</button></div>
+      </div>
+      <div class="review-layout">
+        <div><div id="offer"></div><div id="cards"></div></div>
+        <aside class="assist" id="assist" aria-label="Ask for a change">
+          <h2>Ask for a change</h2>
+          <p class="muted small" id="assist-target">Pick an answer on the left, then ask, for example "make this shorter".
+            I only use facts from your answers.</p>
+          <div class="chips" id="assist-quick" hidden>
+            <button class="chip" type="button" data-ask="Make this shorter.">Make it shorter</button>
+            <button class="chip" type="button" data-ask="Use simpler, plainer words.">Simpler words</button>
+            <button class="chip" type="button" data-ask="Lead with the strongest result.">Lead with the best result</button>
+          </div>
+          <form id="assist-form" class="row" hidden>
+            <label class="sr-only" for="assist-input">Your request</label>
+            <input id="assist-input" type="text" placeholder="e.g. make this shorter" style="flex:1">
+            <button class="btn small" type="submit">Ask</button>
+          </form>
+          <div id="assist-out"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Done -->
+    <section id="screen-done" class="screen" hidden aria-labelledby="done-title">
+      <div class="page-head"><div><h1 id="done-title">Your drafts</h1>
+        <div class="muted" id="done-sub"></div></div>
+        <button class="btn" id="done-to-review" type="button">Back to review</button></div>
+      <ul class="done-list" id="done-list"></ul>
+      <p class="muted small">These are drafts. Submitting and paying happen on Stevie's own site; this assistant never submits or pays.</p>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="assertive"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

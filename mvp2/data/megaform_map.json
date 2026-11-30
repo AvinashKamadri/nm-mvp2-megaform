@@ -1,0 +1,223 @@
+[
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "fb920b294ea0c",
+  "type": "radio",
+  "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since January 1 of 2025, OR a written essay of up to 4,900 characters? (Choose one):",
+  "mega": [
+   "B1"
+  ]
+ },
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "f5a6431eef750",
+  "type": "file",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+  "mega": [
+   "B2"
+  ]
+ },
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "f87dc3dc23d22",
+  "type": "text",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+  "mega": [
+   "B3"
+  ]
+ },
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "fc9e8364a069b",
+  "type": "textarea",
+  "label": "2. If you are providing an essay of up to 4,900 characters, place it in the following space:",
+  "mega": [
+   "D1"
+  ]
+ },
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "fb7a5515c86e5",
+  "type": "textarea",
+  "label": "3. In bullet-list form, provide a brief summary of up to ten (10) of the chief accomplishments of the nominee since the beginning of 2025 (up to 1,150 characters):",
+  "mega": [
+   "D2"
+  ]
+ },
+ {
+  "form_id": 273,
+  "form": "3 - Essay Form",
+  "uid": "f3806097d2ee0",
+  "type": "textarea",
+  "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+  "mega": [
+   "J2"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f398caa8cde73",
+  "type": "radio",
+  "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since January 1 of 2025, OR a written essay of up to 2,000 characters? (Choose one):",
+  "mega": [
+   "B1"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f3dc4c312d419",
+  "type": "info",
+  "label": "Please ensure the video submitted answers the following questions. 1. If this is a brand-new product, state the date on which it was released. If this is a new version of an existing product, state the date on which the update was released 2. Describe the features, functions, and benefits of the nominated product or service 3. Outline the market performance, critical reception, and customer satisfaction with the product or service to date.  State monetary or unit sales figures to date, if possible, and how they compare to expectations or past performance. Provide links to laudatory product or service reviews.  Include some customer testimonials, if applicable",
+  "mega": [
+   "instruction"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f527fd64956e6",
+  "type": "file",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+  "mega": [
+   "B2"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f9a03a13ebc86",
+  "type": "text",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+  "mega": [
+   "B3"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f9e019e3b8a80",
+  "type": "text",
+  "label": "2. If this is a brand-new product, state the date on which it was released. If this is a new version of an existing product, state the date on which the update was released: ",
+  "mega": [
+   "F1"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "fd91c87ed7c30",
+  "type": "textarea",
+  "label": "3. Describe the features, functions, and benefits of the nominated product or service (up to 2,000 characters):",
+  "mega": [
+   "G1"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "fbe23beb537f4",
+  "type": "textarea",
+  "label": "4. Outline the market performance, critical reception, and customer satisfaction with the product or service to date.  State monetary or unit sales figures to date, if possible, and how they compare to expectations or past performance. Provide links to laudatory product or service reviews.  Include some customer testimonials, if applicable (up to 2,500 characters)",
+  "mega": [
+   "G3",
+   "G4"
+  ]
+ },
+ {
+  "form_id": 275,
+  "form": "5 - Product Or Service",
+  "uid": "f515bc4eb4fa6",
+  "type": "textarea",
+  "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+  "mega": [
+   "J2"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "f4970ed2d1327",
+  "type": "radio",
+  "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since Janaury 1 of 2025, OR written answers to the questions? (Choose one):",
+  "mega": [
+   "B1"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "f44dcb3f2020b",
+  "type": "info",
+  "label": "Please ensure the video submitted answers the following questions. 1. Briefly describe the nominated Organization: history and past performance. 2. Outline the Organization's achievements since Janaury 1, 2025. 3. Explain why the achievements you have highlighted are unique or significant. If possible, compare the achievements to the performance of other players in your industry and/or to the nominee's past performance",
+  "mega": [
+   "instruction"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "fb0dad19dafbc",
+  "type": "file",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+  "mega": [
+   "B2"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "f16e7a43ed30f",
+  "type": "text",
+  "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+  "mega": [
+   "B3"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "fddcc3f4d151a",
+  "type": "textarea",
+  "label": "2. Briefly describe the nominated Organization: history and past performance (up to 1,250 characters):",
+  "mega": [
+   "C1"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "fbbdf6e72d032",
+  "type": "textarea",
+  "label": "3. Outline the Organization's achievements since Janaury 1, 2025 that you wish to bring to the  judges' attention (up to 1,500 characters):",
+  "mega": [
+   "D1"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "fe56a65c875fe",
+  "type": "textarea",
+  "label": "4. Explain why the achievements you have highlighted are unique or significant. If possible, compare the achievements to the performance of other players in your industry and/or to the nominee's past performance (up to 1,500 characters):",
+  "mega": [
+   "E1"
+  ]
+ },
+ {
+  "form_id": 288,
+  "form": "1 - Organization Form",
+  "uid": "f1af6c6588855",
+  "type": "textarea",
+  "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+  "mega": [
+   "J2"
+  ]
+ }
+]

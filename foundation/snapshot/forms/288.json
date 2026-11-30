@@ -1,0 +1,144 @@
+{
+ "id": 288,
+ "name": "1 - Organization Form",
+ "dynamic_fields": [
+  {
+   "uid": "f4970ed2d1327",
+   "type": "radio",
+   "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since Janaury 1 of 2025, OR written answers to the questions? (Choose one):",
+   "options": [
+    "A video of up to five (5) minutes",
+    "Written answers to the questions"
+   ],
+   "field_id": "radio",
+   "required": true,
+   "sequence": 1,
+   "max_chars": 100,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f44dcb3f2020b",
+   "type": "info",
+   "label": "Please ensure the video submitted answers the following questions. 1. Briefly describe the nominated Organization: history and past performance. 2. Outline the Organization's achievements since Janaury 1, 2025. 3. Explain why the achievements you have highlighted are unique or significant. If possible, compare the achievements to the performance of other players in your industry and/or to the nominee's past performance",
+   "options": [],
+   "field_id": "info",
+   "required": false,
+   "sequence": 2,
+   "group_uid": "f50cae224dfc5",
+   "max_chars": 100,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fb0dad19dafbc",
+   "type": "file",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "file",
+   "required": false,
+   "sequence": 3,
+   "group_uid": "f50cae224dfc5",
+   "instruction": "",
+   "visible_when": null,
+   "max_file_size": 1000
+  },
+  {
+   "uid": "f16e7a43ed30f",
+   "type": "text",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+   "options": [],
+   "field_id": "text",
+   "required": false,
+   "sequence": 4,
+   "group_uid": "f50cae224dfc5",
+   "max_chars": 200,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fddcc3f4d151a",
+   "type": "textarea",
+   "label": "2. Briefly describe the nominated Organization: history and past performance (up to 1,250 characters):",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 5,
+   "group_uid": "f9008191c60a1",
+   "max_chars": 3000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fbbdf6e72d032",
+   "type": "textarea",
+   "label": "3. Outline the Organization's achievements since Janaury 1, 2025 that you wish to bring to the  judges' attention (up to 1,500 characters):",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 6,
+   "group_uid": "f9008191c60a1",
+   "max_chars": 3000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fe56a65c875fe",
+   "type": "textarea",
+   "label": "4. Explain why the achievements you have highlighted are unique or significant. If possible, compare the achievements to the performance of other players in your industry and/or to the nominee's past performance (up to 1,500 characters):",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 7,
+   "group_uid": "f9008191c60a1",
+   "max_chars": 3000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f1af6c6588855",
+   "type": "textarea",
+   "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+   "field_id": "textarea",
+   "required": false,
+   "sequence": 8,
+   "max_chars": 6000,
+   "min_chars": 0,
+   "instruction": ""
+  }
+ ],
+ "field_groups": [
+  {
+   "uid": "f50cae224dfc5",
+   "label": "",
+   "sequence": 1,
+   "visible_when": {
+    "op": "equals",
+    "field": "f4970ed2d1327",
+    "value": [
+     "A video of up to five (5) minutes"
+    ]
+   }
+  },
+  {
+   "uid": "f9008191c60a1",
+   "label": "",
+   "sequence": 2,
+   "visible_when": {
+    "op": "equals",
+    "field": "f4970ed2d1327",
+    "value": [
+     "Written answers to the questions"
+    ]
+   }
+  }
+ ],
+ "updated_at": "2026-10-06T10:44:29.825102-04:00",
+ "edition": 216,
+ "condition_authoring_enabled": true
+}

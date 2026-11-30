@@ -1,0 +1,109 @@
+{
+  "_note": "Fictional ground-truth test profiles for BOTH MVPs (identical copy). Testers answer only from these facts; where 'missing' lists something, the tester says 'I don't know'. Facts before 2025 are traps: history only, never achievements. Relevance lists are DRAFTS awaiting domain-expert approval. 'filter_test' is the hard-filter variant expected to get zero ABA recommendations.",
+  "profiles": [
+    {
+      "id": "company",
+      "nominee_type": "organization",
+      "entry": {
+        "name": "Harborline Freight Systems, Inc.",
+        "organization_name": "Harborline Freight Systems, Inc.",
+        "organization_city": "Columbus", "organization_state": "OH", "organization_country": "US",
+        "employees": 640, "industry": "Logistics & Supply Chain",
+        "organization_description": "Third-party logistics and freight company serving six US states.",
+        "email": "awards@harborline.example",
+        "operates_in_usa": true, "sector": "business_services"
+      },
+      "background": "Founded in 2009 by two former drivers as a regional less-than-truckload carrier; became a third-party logistics provider and expanded to six states by 2019.",
+      "facts": [
+        {"fact": "Revenue $182M in 2025, up 31% from $139M in 2024", "date": "2025", "evidence": "Audited revenue summary (PDF)"},
+        {"fact": "Launched TideRoute, an in-house machine-learning route planner, used internally, not sold", "date": "April 2025", "evidence": "Launch memo (PDF)"},
+        {"fact": "Empty miles down 18% (April-December 2025 vs the same months of 2024)", "date": "2025", "evidence": "Operations report (PDF)"},
+        {"fact": "On-time delivery rose from 92.1% (2024) to 97.4% (2025)", "date": "2025", "evidence": "Customer scorecard (PNG)"},
+        {"fact": "Opened a Memphis cross-dock hub, 85 new jobs", "date": "September 2025", "evidence": "Press release (URL)"},
+        {"fact": "Replaced 60 diesel trucks with electric; about 4,100 t CO2 avoided per year (estimate)", "date": "2025", "evidence": "Sustainability report (PDF)"},
+        {"fact": "Net Promoter Score rose from 41 to 58", "date": "2024 to 2025", "evidence": "Survey summary (PDF)"},
+        {"fact": "1,200 employee volunteer hours", "date": "2025", "evidence": "Internal newsletter (PDF)"}
+      ],
+      "traps": ["A 2023 state logistics award", "A 2022 acquisition of a warehouse operator"],
+      "missing": ["comparison with competitors or industry benchmarks", "customer testimonials", "profit"],
+      "relevance": {
+        "must": ["B34c", "M69", "M61", "M65"],
+        "acceptable": ["M59", "M74", "B47b", "U01", "Q19"],
+        "must_not": ["P88", "B34a", "B34b", "B55", "B59", "B57", "D34"],
+        "notes": "Company of the Year bands follow the ABA website: Large = more than 250 employees and revenue over $50M, so Harborline (640 employees, $182M revenue in 2025) is B34c; B34a and B34b are the wrong size. Any product category is must-not (TideRoute is not sold)."
+      },
+      "filter_test": {"change": {"organization_country": "CA", "organization_city": "Toronto", "organization_state": "ON", "operates_in_usa": false}, "submitter_country": "US", "expected_aba_recommendations": 0}
+    },
+    {
+      "id": "individual_team",
+      "nominee_type": "individual",
+      "entry": {
+        "name": "Elena Marsh",
+        "organization_name": "Brightpath Community Clinics",
+        "organization_city": "Austin", "organization_state": "TX", "organization_country": "US",
+        "employees": 230, "industry": "Health Providers",
+        "organization_description": "Community primary-care clinics serving patients who could not get timely care.",
+        "email": "elena@brightpath.example",
+        "operates_in_usa": true, "sector": "consumer_services", "gender": "female", "age": 41
+      },
+      "team": {"name": "Brightpath Patient Support team", "size": 14, "lead": "Marco Diaz", "nominee_type": "team", "for_codes": ["J07", "J09"]},
+      "background": "Elena Marsh, a former emergency-room nurse, founded Brightpath in 2021 to serve patients who could not get timely primary care.",
+      "facts": [
+        {"fact": "Clinics grew from 4 to 11", "date": "January to December 2025", "evidence": "Location list (PDF)"},
+        {"fact": "Patients served rose from 15,500 (2024) to 38,000 (2025)", "date": "2025", "evidence": "Annual patient report (PDF)"},
+        {"fact": "Raised a $22M Series B", "date": "June 2025", "evidence": "Press release (URL)"},
+        {"fact": "Sliding-scale program served 6,200 uninsured patients", "date": "launched February 2025", "evidence": "Program summary (PDF)"},
+        {"fact": "Average wait for a first appointment fell from 19 days to 6 days", "date": "2024 to 2025", "evidence": "Scheduling report (PNG)"},
+        {"fact": "Elena mentors 12 women founders through a nonprofit accelerator", "date": "2025", "evidence": "Accelerator letter (PDF)"},
+        {"fact": "Team launched Spanish and English bilingual support", "date": "March 2025", "evidence": "Launch announcement (URL)"},
+        {"fact": "Team first-response time fell from 9 hours to 35 minutes", "date": "2024 to 2025", "evidence": "Support dashboard export (PNG)"},
+        {"fact": "Team satisfaction score rose from 4.2 to 4.8 out of 5", "date": "2024 to 2025", "evidence": "Support dashboard export (PNG)"}
+      ],
+      "traps": ["The 2021 founding story", "A $4M seed round in 2023"],
+      "missing": ["revenue (Elena prefers not to share)", "headcount at the start of 2025", "any comparison with other clinics"],
+      "relevance": {
+        "must": ["D20", "D36", "J07", "J09"],
+        "acceptable": ["D37", "A21", "A44d", "J04", "B28b"],
+        "must_not": ["D39", "Q04", "A39a", "A39b", "A39c", "A39d", "J05"],
+        "notes": "Brightpath runs clinics, so its industry is Health Providers. D20 (Best Entrepreneur - Health Products & Services) stays must but is a needs-check: the Entrepreneur categories offer no Health Providers industry, so the closest one must be chosen. J07 and J09 are for the Brightpath Patient Support team (a second nominee, type team). B28b is a company angle outside this profile's focus and needs revenue (missing) to confirm the Medium band. Product categories are must-not."
+      },
+      "filter_test": {"change": {"organization_country": "MX", "organization_city": "Monterrey", "organization_state": "NL", "operates_in_usa": false}, "submitter_country": "US", "expected_aba_recommendations": 0}
+    },
+    {
+      "id": "product",
+      "nominee_type": "product",
+      "entry": {
+        "name": "Ledgerly Close",
+        "organization_name": "Ledgerly, Inc.",
+        "organization_city": "Denver", "organization_state": "CO", "organization_country": "US",
+        "employees": 120, "industry": "Computer Software",
+        "organization_description": "Cloud software that automates a finance team's month-end close.",
+        "email": "awards@ledgerly.example",
+        "operates_in_usa": true, "sector": "business_products"
+      },
+      "background": "Ledgerly, Inc. was founded in 2022. Ledgerly Close uses an AI agent to reconcile accounts and draft journal entries for an accountant to review.",
+      "facts": [
+        {"fact": "Version 1 released as a brand-new product", "date": "February 18, 2025", "evidence": "Release notes (URL)"},
+        {"fact": "Version 2 added multi-entity consolidation", "date": "November 2025", "evidence": "Release notes (URL)"},
+        {"fact": "310 paying customers", "date": "December 2025", "evidence": "Customer count export (PNG)"},
+        {"fact": "$6.4M annual recurring revenue", "date": "December 2025", "evidence": "Finance summary (PDF)"},
+        {"fact": "Close time fell from 9 days to 3.5 days (median of 40 customer surveys)", "date": "2025", "evidence": "Survey summary (PDF)"},
+        {"fact": "Rated 4.7 out of 5 from 180 reviews on a software review site", "date": "December 2025", "evidence": "Review page (URL)"},
+        {"fact": "Integrates with NetSuite, QuickBooks Online and Sage Intacct", "date": "2025", "evidence": "Integrations page (URL)"},
+        {"fact": "SOC 2 Type II report", "date": "October 2025", "evidence": "Auditor letter (PDF)"},
+        {"fact": "Testimonial: \"We closed November in three days for the first time.\" (CFO, a regional retailer)", "date": "2025", "evidence": "Signed quote (PDF)"},
+        {"fact": "Testimonial: \"Our team stopped dreading month-end.\" (Controller, a healthcare group)", "date": "2025", "evidence": "Signed quote (PDF)"}
+      ],
+      "traps": ["A 2024 beta with 25 design partners"],
+      "missing": ["sales against internal targets", "comparison with competing products", "unit sales (it is a subscription)"],
+      "relevance": {
+        "must": ["P58", "P30b", "P24"],
+        "acceptable": ["P59", "P27", "P02", "P35"],
+        "company_angle": ["Q20", "Q15"],
+        "must_not": ["S01", "S10", "S37", "P04", "P05a", "P05b", "P05c", "P05d", "P23", "P14", "B58c"],
+        "notes": "All education categories (S01-S37) are must-not. Q20 and Q15 are company-angle categories: eligible only if the user adds Ledgerly, Inc. as a nominee (type organization). B58c is must-not: Ledgerly began operations in 2022 and Tech Startup of the Year requires operations since January 1, 2024."
+      },
+      "filter_test": {"change": {"organization_country": "GB", "organization_city": "London", "organization_state": "", "operates_in_usa": false}, "submitter_country": "US", "expected_aba_recommendations": 0}
+    }
+  ]
+}

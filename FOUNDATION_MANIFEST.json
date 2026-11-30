@@ -1,0 +1,31 @@
+{
+ "algorithm": "sha256",
+ "file_count": 23,
+ "files": {
+  "READY": "be75136e857845775662991c73355e4e6c1a3bbac1a03495b8e4c6ee49eb4fec",
+  "VERSION": "eb8d72a2c4783965876f89d494d6ecdd3502c814e0229d50cea66eb65169856d",
+  "__init__.py": "10c41a8ec2b94679fb7e410836bb4debddc5a8f4c1794ff87348c4532994fc26",
+  "catalog.py": "d2b4143691f05e28feb375c5d4033049642126a8045f18e966a63754c93ca4ed",
+  "config.py": "1841d16a2e4777dc9edcbe4f3364c48ef5f73ed843d9abcba7d77631023456c1",
+  "db.py": "98d400825ed9b91c8066b63ff7ba3e954140cedd69e87ea54572b14ffaa1ecb0",
+  "eligibility.py": "6b88bb5f5d9d090e15b6cfea9cc0bf7ebf9befc29f0f2428a3ce369b6268bbc6",
+  "forms.py": "256b7e22527d3421d21393149f4c63824591dc991666afd9640f7f0207e8be3f",
+  "gateway.py": "b09fc342dbe2d6c45799c6097e8d077597680171ccb722a29cfa5e0791400dd8",
+  "logs.py": "214be374de18cc400cd5c8f59bdf9b804b2e625f62c266c976f9509f4fa9c174",
+  "snapshot/categories.json": "e461f38fcb9520538a4e7b806bddb7952d9bf816348fd3c215c75cb34dd7fc0f",
+  "snapshot/fees.json": "0c7b8c8282a6ded1edc270a4297700c75774716aefba4b3b86537f0158c587d3",
+  "snapshot/forms/273.json": "b27f6dc414fc5c6d03940a84b318b992b02cd84eed315d63a1f3543aaaedc8aa",
+  "snapshot/forms/275.json": "83b114d186291a6a8b264db37d6d28ff326e76ecf92ad717f775391d05677f18",
+  "snapshot/forms/288.json": "d8ab01d237849b3d04ab04734e05294f73dd4a2b7a2889d0cd4e9b04a8d02edc",
+  "snapshot/group_intros.json": "1e287bf4b1737b41afcbf123e4b2df21b5f02f8f2477dec9508a8d4670dd49d5",
+  "snapshot/meta.json": "3e1da8efd3820def002c236f495184f4a6bb29d39568102391b1dc5126bcfd98",
+  "stevie.py": "cbf39e6a0a250e5f532b867dd89b43fb18aef156b7320fd7763f6ad9b358991c",
+  "testdata/profiles.json": "ba592adb6797ebbb19033972c061ce3ffdc7b72bc0be70991f18cd6bee99f88e",
+  "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tools/build_snapshot.py": "ab992362ef05ea7aaf04ff3c3e0c53f503bb878240b650a145796b791d21c273",
+  "tools/check_foundation_sync.py": "79960d8ee1b5fddaa882c39a269b185e0f23566291ff094da1477f082738babf",
+  "tools/l1_smoke.py": "e7f466be1a8b7a89a430ce3f3460317ac3e84b5b64615e4e01aee127bbf261ab"
+ },
+ "root": "foundation",
+ "version": "1.0.4"
+}

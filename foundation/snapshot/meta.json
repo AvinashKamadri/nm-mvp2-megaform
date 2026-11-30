@@ -1,0 +1,322 @@
+{
+ "snapshot_date": "2026-11-26",
+ "program": {
+  "abbr": "ABA",
+  "name": "The 2027 American Business Awards",
+  "edition": 2027,
+  "eligibility_period": {
+   "start": "2025-01-01",
+   "end": "2027-03-11"
+  },
+  "final_deadline": "2027-03-11",
+  "deadlines": [
+   {
+    "date": "2026-11-18",
+    "kind": "first_early_bird"
+   },
+   {
+    "date": "2027-01-11",
+    "kind": "second_early_bird",
+    "note": "FAQ date; the fee PDF uses 'before December 18' for the second price step. Confirm with Stevie."
+   },
+   {
+    "date": "2027-02-10",
+    "kind": "primary"
+   },
+   {
+    "date": "2027-03-11",
+    "kind": "final",
+    "note": "late fee $55 per entry"
+   }
+  ],
+  "rules": {
+   "nominee": "Any organization or person in the United States can be nominated.",
+   "program_scope": "Open to all organizations with operations in the USA.",
+   "submitter": "Any person, group, or organization may submit entries.",
+   "hard_filter": "The NOMINEE (organization, or the person's organization) must have operations in the USA. The submitter's location does not matter."
+  },
+  "sources": [
+   "https://aba.stevieawards.com/about/faq/",
+   "https://aba.stevieawards.com/Enter/entry-preparation-tips",
+   "https://aba.stevieawards.com/Enter/entry-fees",
+   "https://blog.stevieawards.com/hubfs/ABA27/ABA27EntryFees.pdf"
+  ]
+ },
+ "pilot_forms": {
+  "288": "organization",
+  "273": "essay",
+  "275": "product_service"
+ },
+ "category_count": 525,
+ "category_counts": {
+  "essay": 184,
+  "product_service": 136,
+  "organization": 205
+ },
+ "industries": [
+  "Advertising, Marketing, & Public Relations",
+  "Aerospace & Defense",
+  "Agriculture & Agritech",
+  "Apparel, Beauty & Fashion",
+  "Automotive & Transport Equipment",
+  "Banking",
+  "Biotechnology",
+  "Business & Professional Services",
+  "Chemicals",
+  "Computer Hardware",
+  "Computer Services",
+  "Computer Software",
+  "Conglomerates",
+  "Consumer Products - Durables",
+  "Consumer Products - Non-Durables",
+  "Consumer Services",
+  "Cybersecurity",
+  "Diversified Services",
+  "E-commerce",
+  "Education & EdTech",
+  "Electronics",
+  "Energy",
+  "Environmental Services / CleanTech",
+  "Financial Services",
+  "Food & Beverage",
+  "Gaming & Esports",
+  "Health Products & Services",
+  "Health Providers",
+  "Hospitality & Leisure",
+  "Human Resources & HR Technology",
+  "Insurance",
+  "Internet/New Media",
+  "Legal",
+  "Logistics & Supply Chain",
+  "Manufacturing",
+  "Materials & Construction",
+  "Media & Entertainment",
+  "Metals & Mining",
+  "Non-Profit or Government Organizations",
+  "Pharmaceuticals",
+  "Real Estate",
+  "Retail",
+  "Telecommunications",
+  "Transportation",
+  "Utilities",
+  "Venture Capital & Private Equity"
+ ],
+ "industry_aliases": {
+  "Education & Training": "Education & EdTech",
+  "Non-Profit Organizations": "Non-Profit or Government Organizations"
+ },
+ "industry_families": {
+  "B": {
+   "label": "Company of the Year",
+   "codes": "B01-B46",
+   "industries": [
+    "Advertising, Marketing, & Public Relations",
+    "Aerospace & Defense",
+    "Agriculture & Agritech",
+    "Apparel, Beauty & Fashion",
+    "Automotive & Transport Equipment",
+    "Banking",
+    "Biotechnology",
+    "Business & Professional Services",
+    "Chemicals",
+    "Computer Hardware",
+    "Computer Services",
+    "Computer Software",
+    "Conglomerates",
+    "Consumer Products - Durables",
+    "Consumer Products - Non-Durables",
+    "Consumer Services",
+    "Cybersecurity",
+    "Diversified Services",
+    "E-commerce",
+    "Education & EdTech",
+    "Electronics",
+    "Energy",
+    "Environmental Services / CleanTech",
+    "Financial Services",
+    "Food & Beverage",
+    "Gaming & Esports",
+    "Health Products & Services",
+    "Health Providers",
+    "Hospitality & Leisure",
+    "Human Resources & HR Technology",
+    "Insurance",
+    "Internet/New Media",
+    "Legal",
+    "Logistics & Supply Chain",
+    "Manufacturing",
+    "Materials & Construction",
+    "Media & Entertainment",
+    "Metals & Mining",
+    "Non-Profit or Government Organizations",
+    "Pharmaceuticals",
+    "Real Estate",
+    "Retail",
+    "Telecommunications",
+    "Transportation",
+    "Utilities",
+    "Venture Capital & Private Equity"
+   ]
+  },
+  "A": {
+   "label": "Achievement in Management",
+   "codes": "A01-A36",
+   "industries": [
+    "Advertising, Marketing, & Public Relations",
+    "Aerospace & Defense",
+    "Apparel, Beauty & Fashion",
+    "Automotive & Transport Equipment",
+    "Banking",
+    "Business & Professional Services",
+    "Chemicals",
+    "Computer Hardware",
+    "Computer Services",
+    "Computer Software",
+    "Conglomerates",
+    "Consumer Products - Durables",
+    "Consumer Products - Non-Durables",
+    "Consumer Services",
+    "Diversified Services",
+    "Education & EdTech",
+    "Electronics",
+    "Energy",
+    "Financial Services",
+    "Food & Beverage",
+    "Health Products & Services",
+    "Hospitality & Leisure",
+    "Insurance",
+    "Internet/New Media",
+    "Legal",
+    "Manufacturing",
+    "Materials & Construction",
+    "Media & Entertainment",
+    "Metals & Mining",
+    "Non-Profit or Government Organizations",
+    "Pharmaceuticals",
+    "Real Estate",
+    "Retail",
+    "Telecommunications",
+    "Transportation",
+    "Utilities"
+   ]
+  },
+  "D": {
+   "label": "Best Entrepreneur",
+   "codes": "D01-D35",
+   "industries": [
+    "Advertising, Marketing, & Public Relations",
+    "Aerospace & Defense",
+    "Apparel, Beauty & Fashion",
+    "Automotive & Transport Equipment",
+    "Banking",
+    "Business & Professional Services",
+    "Chemicals",
+    "Computer Hardware",
+    "Computer Services",
+    "Computer Software",
+    "Conglomerates",
+    "Consumer Products - Durables",
+    "Consumer Products - Non-Durables",
+    "Consumer Services",
+    "Diversified Services",
+    "Electronics",
+    "Energy",
+    "Financial Services",
+    "Food & Beverage",
+    "Health Products & Services",
+    "Hospitality & Leisure",
+    "Insurance",
+    "Internet/New Media",
+    "Legal",
+    "Manufacturing",
+    "Materials & Construction",
+    "Media & Entertainment",
+    "Metals & Mining",
+    "Non-Profit or Government Organizations",
+    "Pharmaceuticals",
+    "Real Estate",
+    "Retail",
+    "Telecommunications",
+    "Transportation",
+    "Utilities"
+   ]
+  }
+ },
+ "sectors": [
+  "business_products",
+  "business_services",
+  "consumer_products",
+  "consumer_services",
+  "association_government_nonprofit",
+  "tech_hardware",
+  "tech_services",
+  "tech_software",
+  "tech_other"
+ ],
+ "tech_segments": [
+  "hardware",
+  "services",
+  "software",
+  "other"
+ ],
+ "nominee_types": [
+  "organization",
+  "individual",
+  "team",
+  "product"
+ ],
+ "company_size_bands": {
+  "Small": {
+   "employees": [
+    1,
+    50
+   ],
+   "revenue_usd": [
+    null,
+    10000000
+   ],
+   "text": "Small (≤ 50 employees and revenue ≤ $10 million)"
+  },
+  "Medium": {
+   "employees": [
+    51,
+    250
+   ],
+   "revenue_usd": [
+    null,
+    50000000
+   ],
+   "text": "Medium-size (≤ 250 employees and revenue ≤ $50 million)"
+  },
+  "Large": {
+   "employees": [
+    251,
+    null
+   ],
+   "revenue_usd": [
+    50000001,
+    null
+   ],
+   "text": "Large (> 250 employees and revenue > $50 million)"
+  }
+ },
+ "sources": {
+  "catalog": "live Stevie catalog copy 2026-11-24 (read-only)",
+  "website": "StevieAwards/Stevie-Awards-CloudCannon@aba-new-template",
+  "fees": "ABA27EntryFees.pdf"
+ },
+ "decisions": [
+  "2026-11-26 (lead): Stevie drafts carry no shipping address (the entrant PATCH cannot store one). The adapter never sends one; verify_draft checks exists_in_category, status_saved, answers_equal, entry_details_present (the 8 fields Stevie needs for 'saved') and attachments_present.",
+  "2026-11-26 (lead): an industry category is matched within its family's own list (B01-B46, A01-A36, D01-D35). An industry the family offers but that differs is not eligible; an industry the family does not offer is a needs-check item (the closest offered industry must be chosen).",
+  "2026-11-26 (lead): Company of the Year bands follow the ABA website (employees and revenue); revenue unknown or outside the band is a needs-check item."
+ ],
+ "assumptions_to_confirm": [
+  "Company of the Year bands (B01-B46) follow the ABA website: Small <= 50 employees and revenue <= $10M; Medium-size <= 250 employees and revenue <= $50M; Large > 250 employees and revenue > $50M. Employees pick the band; revenue outside the band (or unknown) is a needs-check item, because the published bands leave gaps (e.g. 300 employees with $20M revenue fits none).",
+  "Startup categories (B56, B58: 'began operations since January 1, 2024'; Q09: no rule published) are never filtered automatically; always a needs-check item.",
+  "Second early-bird date: FAQ January 11, 2027 vs fee PDF December 18 step (fees use the PDF).",
+  "Fee code mismatch for Technology Executive / Technical Professional (matched by name: N02 $255 tier, N01 free).",
+  "Industry aliases: 'Education & Training' (A17) = 'Education & EdTech'; 'Non-Profit Organizations' (D29) = 'Non-Profit or Government Organizations'.",
+  "Nominee types from website text: B48/B51/B54 accept an organization, team or individual; U16 recognizes organizations.",
+  "L1 organization_size values: the backend accepts any text (max 51). The adapter maps employees to buckets 1-10, 11-49, 50-99, 100-249, 250-499, 500-999, 1000-4999, 5000+ (frontend examples: 1-10, 11-49, 5000+). Confirm the entrant frontend's exact list."
+ ]
+}

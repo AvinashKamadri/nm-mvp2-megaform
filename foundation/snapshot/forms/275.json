@@ -1,0 +1,158 @@
+{
+ "id": 275,
+ "name": "5 - Product Or Service",
+ "dynamic_fields": [
+  {
+   "uid": "f398caa8cde73",
+   "type": "radio",
+   "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since January 1 of 2025, OR a written essay of up to 2,000 characters? (Choose one):",
+   "options": [
+    "A video of up to five (5) minutes",
+    "An essay of up to 2,000 characters"
+   ],
+   "field_id": "radio",
+   "required": true,
+   "sequence": 1,
+   "max_chars": 100,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f3dc4c312d419",
+   "type": "info",
+   "label": "Please ensure the video submitted answers the following questions. 1. If this is a brand-new product, state the date on which it was released. If this is a new version of an existing product, state the date on which the update was released 2. Describe the features, functions, and benefits of the nominated product or service 3. Outline the market performance, critical reception, and customer satisfaction with the product or service to date.  State monetary or unit sales figures to date, if possible, and how they compare to expectations or past performance. Provide links to laudatory product or service reviews.  Include some customer testimonials, if applicable",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "info",
+   "required": false,
+   "sequence": 2,
+   "group_uid": "f7e653212a23b",
+   "instruction": "",
+   "max_file_size": 1000
+  },
+  {
+   "uid": "f527fd64956e6",
+   "type": "file",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "file",
+   "required": false,
+   "sequence": 3,
+   "group_uid": "f7e653212a23b",
+   "instruction": "",
+   "max_file_size": 1000
+  },
+  {
+   "uid": "f9a03a13ebc86",
+   "type": "text",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "text",
+   "required": false,
+   "sequence": 4,
+   "group_uid": "f7e653212a23b",
+   "max_chars": 200,
+   "instruction": "",
+   "max_file_size": 1000
+  },
+  {
+   "uid": "f9e019e3b8a80",
+   "type": "text",
+   "label": "2. If this is a brand-new product, state the date on which it was released. If this is a new version of an existing product, state the date on which the update was released: ",
+   "field_id": "text",
+   "required": true,
+   "sequence": 5,
+   "group_uid": "fe2a9285e4fc9",
+   "max_chars": 100,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fd91c87ed7c30",
+   "type": "textarea",
+   "label": "3. Describe the features, functions, and benefits of the nominated product or service (up to 2,000 characters):",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 6,
+   "group_uid": "fe2a9285e4fc9",
+   "max_chars": 4000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fbe23beb537f4",
+   "type": "textarea",
+   "label": "4. Outline the market performance, critical reception, and customer satisfaction with the product or service to date.  State monetary or unit sales figures to date, if possible, and how they compare to expectations or past performance. Provide links to laudatory product or service reviews.  Include some customer testimonials, if applicable (up to 2,500 characters)",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 7,
+   "group_uid": "fe2a9285e4fc9",
+   "max_chars": 5000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f515bc4eb4fa6",
+   "type": "textarea",
+   "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+   "field_id": "textarea",
+   "required": false,
+   "sequence": 8,
+   "max_chars": 6000,
+   "min_chars": 0,
+   "instruction": ""
+  }
+ ],
+ "field_groups": [
+  {
+   "uid": "f7e653212a23b",
+   "label": "",
+   "sequence": 1,
+   "visible_when": {
+    "op": "equals",
+    "field": "f398caa8cde73",
+    "value": [
+     "A video of up to five (5) minutes"
+    ]
+   }
+  },
+  {
+   "uid": "fe2a9285e4fc9",
+   "label": "",
+   "sequence": 2,
+   "visible_when": {
+    "op": "equals",
+    "field": "f398caa8cde73",
+    "value": [
+     "An essay of up to 2,000 characters"
+    ]
+   }
+  }
+ ],
+ "updated_at": "2026-10-08T09:32:45.043721-04:00",
+ "edition": 216,
+ "condition_authoring_enabled": true
+}

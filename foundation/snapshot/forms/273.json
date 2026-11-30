@@ -1,0 +1,126 @@
+{
+ "id": 273,
+ "name": "3 - Essay Form",
+ "dynamic_fields": [
+  {
+   "uid": "fb920b294ea0c",
+   "type": "radio",
+   "label": "1. Which will you submit for your nomination in this category, a video of up to five (5) minutes, explaining the nominated achievements since January 1 of 2025, OR a written essay of up to 4,900 characters? (Choose one):",
+   "options": [
+    "A video of up to five (5) minutes",
+    "An essay of up to 4,900 characters"
+   ],
+   "field_id": "radio",
+   "required": true,
+   "sequence": 1,
+   "max_chars": 100,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f5a6431eef750",
+   "type": "file",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may also upload a copy of your video here.",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "file",
+   "required": false,
+   "sequence": 2,
+   "group_uid": "f0fcfb5abff61",
+   "instruction": "",
+   "max_file_size": 1000
+  },
+  {
+   "uid": "f87dc3dc23d22",
+   "type": "text",
+   "label": "If you are submitting a video of up to five (5) minutes in length, you may add a link to the file here.",
+   "options": [
+    "mp4",
+    "mov",
+    "wav",
+    "flv",
+    "avi",
+    "swf",
+    "wmv"
+   ],
+   "field_id": "text",
+   "required": false,
+   "sequence": 3,
+   "group_uid": "f0fcfb5abff61",
+   "max_chars": 200,
+   "instruction": "",
+   "max_file_size": 1000
+  },
+  {
+   "uid": "fc9e8364a069b",
+   "type": "textarea",
+   "label": "2. If you are providing an essay of up to 4,900 characters, place it in the following space:",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 4,
+   "group_uid": "f945910bf8028",
+   "max_chars": 9000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "fb7a5515c86e5",
+   "type": "textarea",
+   "label": "3. In bullet-list form, provide a brief summary of up to ten (10) of the chief accomplishments of the nominee since the beginning of 2025 (up to 1,150 characters):",
+   "field_id": "textarea",
+   "required": true,
+   "sequence": 5,
+   "group_uid": "f945910bf8028",
+   "max_chars": 3000,
+   "min_chars": 0,
+   "instruction": ""
+  },
+  {
+   "uid": "f3806097d2ee0",
+   "type": "textarea",
+   "label": "Optional: Reference any attachments of supporting materials throughout this nomination and how they provide evidence of the claims you have made in this nomination (up to 1,500 characters):",
+   "field_id": "textarea",
+   "required": false,
+   "sequence": 6,
+   "max_chars": 6000,
+   "min_chars": 0,
+   "instruction": ""
+  }
+ ],
+ "field_groups": [
+  {
+   "uid": "f0fcfb5abff61",
+   "label": "",
+   "sequence": 1,
+   "visible_when": {
+    "op": "equals",
+    "field": "fb920b294ea0c",
+    "value": [
+     "A video of up to five (5) minutes"
+    ]
+   }
+  },
+  {
+   "uid": "f945910bf8028",
+   "label": "",
+   "sequence": 2,
+   "visible_when": {
+    "op": "equals",
+    "field": "fb920b294ea0c",
+    "value": [
+     "An essay of up to 4,900 characters"
+    ]
+   }
+  }
+ ],
+ "updated_at": "2026-10-06T12:48:45.602241-04:00",
+ "edition": 216,
+ "condition_authoring_enabled": true
+}

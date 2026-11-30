@@ -1,0 +1,49 @@
+{
+ "periods": [
+  {
+   "before": "2026-11-19",
+   "label": "Submitted before November 19"
+  },
+  {
+   "before": "2026-12-18",
+   "label": "Submitted before December 18"
+  },
+  {
+   "before": "2027-02-11",
+   "label": "Submitted before February 11"
+  },
+  {
+   "before": null,
+   "label": "Submitted after February 10 (includes $55 late fee)"
+  }
+ ],
+ "tiers": {
+  "T490": [
+   490,
+   525,
+   570,
+   625
+  ],
+  "T325": [
+   325,
+   360,
+   405,
+   460
+  ],
+  "T255": [
+   255,
+   290,
+   335,
+   390
+  ],
+  "FREE": [
+   0,
+   0,
+   0,
+   55
+  ]
+ },
+ "currency": "USD",
+ "rule": "period = first one whose 'before' date (exclusive) is after the submission date, else the last",
+ "note": "Transcribed from ABA27EntryFees.pdf. Fee PDF second step is 'before December 18'; the FAQ lists the second early-bird deadline as January 11, 2027. Confirm with Stevie."
+}
